@@ -1,0 +1,39 @@
+ACTIVIDAD 1: CALCULO DE GANANCIAS
+
+ENTRADAS:
+- nombreProducto (texto): nombre del producto.
+- cantidad (entero): cantidad adquirida.
+- costoUnitario (numero): costo unitario en Bs.
+- precioVenta (numero): precio de venta en Bs.
+
+SALIDAS:
+- Mensajes de error si cantidad <= 0, costoUnitario <= 0 o precioVenta < 0.
+- Si los datos son validos:
+  - inversion (cantidad * costoUnitario).
+  - ingresoPotencial (cantidad * precioVenta).
+  - gananciaBruta (ingresoPotencial - inversion).
+  - rentabilidad ((gananciaBruta / inversion) * 100).
+
+PASOS DEL ALGORITMO:
+1. Solicitar al usuario el nombre del producto, la cantidad adquirida, el costo unitario y el precio de venta.
+2. Verificar si cantidad es menor o igual a 0; si es asi, mostrar mensaje de error y finalizar.
+3. Verificar si costoUnitario es menor o igual a 0; si es asi, mostrar mensaje de error y finalizar.
+4. Verificar si precioVenta es menor a 0; si es asi, mostrar mensaje de error y finalizar.
+5. Calcular inversion = cantidad * costoUnitario.
+6. Calcular ingresoPotencial = cantidad * precioVenta.
+7. Calcular gananciaBruta = ingresoPotencial - inversion.
+8. Calcular rentabilidad = (gananciaBruta / inversion) * 100.
+9. Mostrar los resultados en pantalla.
+
+PRUEBAS:
+- Prueba 1:
+  Entradas: Poleras, 20, 25, 40.
+  Resultado esperado: Inversion Bs 500, ingreso potencial Bs 800, ganancia bruta Bs 300, rentabilidad 60%.
+  Resultado en Python: Inversion Bs 500.0, ingreso potencial Bs 800.0, ganancia bruta Bs 300.0, rentabilidad 60.0%.
+  Resultado en C#: Inversion Bs 500, ingreso potencial Bs 800, ganancia bruta Bs 300, rentabilidad 60%.
+
+- Prueba 2 (Caso invalido cantidad 0):
+  Entradas: Poleras, 0, 25, 40.
+  Resultado esperado: Mensaje de error indicando que la cantidad adquirida debe ser mayor a cero.
+  Resultado en Python: Muestra error de cantidad menor o igual a cero.
+  Resultado en C#: Muestra error de cantidad menor o igual a cero.
